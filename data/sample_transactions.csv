@@ -1,0 +1,5 @@
+transaction_id,customer_id,amount,currency,country,timestamp,direction
+T1,C100,4000,USD,US,2026-01-01,in
+T2,C100,3500,USD,US,2026-01-02,out
+T3,C100,3000,USD,US,2026-01-03,out
+T4,C200,250,USD,GB,2026-01-03,in
